@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Academic homepage of Lixin Zhang, a graduate student at South China Normal University." />
+  <title>Lixin Zhang | South China Normal University</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #5f6b7a;
+      --line: #d9e0e8;
+      --paper: #ffffff;
+      --wash: #f5f7fa;
+      --accent: #0d5c63;
+      --accent-soft: #e9f4f4;
+      --warning: #fff4cc;
+      --warning-border: #e4bd36;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+                   Arial, sans-serif;
+      color: var(--ink);
+      background: var(--wash);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover { text-decoration-thickness: 2px; }
+
+    .page {
+      width: min(940px, calc(100% - 32px));
+      margin: 40px auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 16px 44px rgba(24, 37, 58, 0.08);
+      overflow: hidden;
+    }
+
+    header {
+      padding: 54px 56px 38px;
+      background:
+        radial-gradient(circle at 92% 8%, rgba(13, 92, 99, 0.10), transparent 34%),
+        linear-gradient(180deg, #ffffff 0%, #fbfdfd 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 4.1rem);
+      letter-spacing: -0.045em;
+      line-height: 1.06;
+    }
+
+    .cn-name {
+      font-size: 0.42em;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      color: var(--muted);
+    }
+
+    .role {
+      margin: 18px 0 0;
+      font-size: 1.12rem;
+      color: var(--muted);
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-top: 22px;
+      font-size: 0.98rem;
+    }
+
+    .contact span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .notice {
+      margin-top: 24px;
+      padding: 12px 14px;
+      border: 1px solid var(--warning-border);
+      border-radius: 10px;
+      background: var(--warning);
+      font-size: 0.94rem;
+    }
+
+    main { padding: 18px 56px 52px; }
+
+    section {
+      padding-top: 30px;
+    }
+
+    section + section {
+      margin-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+
+    p { margin: 0; }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 16px;
+    }
+
+    .tag {
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .publication {
+      padding: 18px 0;
+    }
+
+    .publication + .publication {
+      border-top: 1px dashed var(--line);
+    }
+
+    .publication-title {
+      margin: 0 0 6px;
+      font-size: 1.03rem;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .publication-meta {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .publication-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.93rem;
+    }
+
+    footer {
+      padding: 20px 56px 26px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.88rem;
+      background: #fbfcfd;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 18px, 940px);
+        margin: 9px auto;
+        border-radius: 14px;
+      }
+
+      header, main, footer {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      header { padding-top: 38px; }
+      main { padding-bottom: 38px; }
+      .cn-name { display: block; margin-top: 10px; }
+    }
+  </style>
+</head>
+
+<body>
+  <article class="page">
+    <header>
+      <p class="eyebrow">Academic Homepage</p>
+      <h1>Lixin Zhang <span class="cn-name">张立新</span></h1>
+      <p class="role">
+        Graduate Student · South China Normal University<br />
+        华南师范大学研究生
+      </p>
+
+      <div class="contact" aria-label="Contact information">
+        <span>📍 Guangzhou, China</span>
+        <span>✉️ <strong>2024023730@m.scnu.edu.cn</strong></span>
+      </div>
+
+
+    <main>
+      <section aria-labelledby="about">
+        <h2 id="about">About</h2>
+        <p>
+          I am a graduate student at South China Normal University. My research interests
+          include Image Super-resolution, computational imaging, image
+          reconstruction, and image denoising.
+        </p>
+        <div class="tags" aria-label="Research interests">
+          <span class="tag">Image Super-resolution</span>
+          <span class="tag">Computational Imaging</span>
+          <span class="tag">Image Reconstruction</span>
+          <span class="tag">Image Denoising</span>
+        </div>
+      </section>
+
+      <section aria-labelledby="publications">
+        <h2 id="publications">Selected Publications</h2>
+
+        <article class="publication">
+          <p class="publication-title">
+            Enhancing the robustness of parameter estimation in structured illumination
+            microscopy via self-supervised learning denoising
+          </p>
+          <p class="publication-meta">
+            <em>Optics and Lasers in Engineering</em>, 201, 109709, 2026.
+          </p>
+          <div class="publication-links">
+            <a href="https://doi.org/10.1016/j.optlaseng.2026.109709"
+               target="_blank" rel="noopener noreferrer">DOI</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <p class="publication-title">
+            High-fidelity reconstruction in structured illumination microscopy through
+            accurate noise modeling and multi-scale wavelet denoising
+          </p>
+          <p class="publication-meta">
+            <em>Photonics Research</em>, 2026.
+          </p>
+          <div class="publication-links">
+            <a href="https://doi.org/10.1364/PRJ.585263"
+               target="_blank" rel="noopener noreferrer">DOI</a>
+            <a href="https://www.researching.cn/articles/OJ9d9b4543a33a102"
+               target="_blank" rel="noopener noreferrer">Article page</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      Last updated: July 2026
+    </footer>
+  </article>
+</body>
+</html>
